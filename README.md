@@ -5,7 +5,7 @@ Filtered playlist containing only TSN (The Sports Network) channels from the [ip
 ## 📺 Playlist URL
 
 ```
-https://raw.githubusercontent.com/YOUR_USERNAME/tsn-iptv-playlist/main/tsn-playlist.m3u
+https://raw.githubusercontent.com/Matheesan2113/tsn-iptv-playlist/main/tsn-playlist.m3u
 ```
 
 ## 📋 Included Channels
