@@ -52,3 +52,7 @@ This repository contains only filtered links from the [iptv-org/iptv](https://gi
 ## 📄 License
 
 CC0 - Public Domain
+
+---
+
+Maintained by [Matheesan Manokaran](https://matheesan.ca).
